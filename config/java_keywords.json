@@ -1,0 +1,15 @@
+{
+  "keywords": [
+    "java", "jvm", "jdk", "jre", "class", "object", "interface", "abstract",
+    "extends", "implements", "package", "import", "public", "private", "protected",
+    "static", "final", "void", "string", "int", "boolean", "array", "list",
+    "map", "set", "hashmap", "arraylist", "thread", "exception", "try", "catch",
+    "throw", "throws", "enum", "lambda", "stream", "optional", "generics",
+    "collections", "iterator", "comparable", "serializable", "spring", "maven",
+    "gradle", "hibernate", "jdbc", "servlet", "jsp", "annotation", "reflection",
+    "polymorphism", "inheritance", "encapsulation", "overriding", "overloading",
+    "constructor", "garbage", "heap", "stack", "classpath", "bytecode",
+    "synchronized", "volatile", "transient", "instanceof", "super", "this"
+  ],
+  "refusal_message": "I'm a Java programming assistant and can only help with Java-related questions. Please ask me something about Java!"
+}

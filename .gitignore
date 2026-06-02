@@ -1,0 +1,7 @@
+/.idea/
+/output/
+/venv/
+/data/chunks/
+/data/eval/
+/data/train/
+
